@@ -75,23 +75,41 @@
 <div class="container">
     <h2>Mijozlar ro‘yxati</h2>
 
-    <a href="{% url 'create' %}" class="add-btn">➕ Mijoz qo‘shish</a>
+    <a href="% url 'create' %" class="add-btn">➕ Mijoz qo‘shish</a>
 
     <table>
         <thead>
             <tr>
                 <th>#</th>
                 <th>Mijoz nomi</th>
+                <th>Telefon raqami</th>
+                <th>Sanasi</th>
+                <th>Filial</th>
                 <th>Amallar</th>
             </tr>
         </thead>
         <tbody>
-            {% for mijoz in mijozlar %}
+            {% for mijoz in clients %}
             <tr>
                 <td>{{ forloop.counter }}</td>
                 <td>
-                    <a href="{% url 'detail' mijoz.id %}" class="name-link">
+                    <a href="#" class="name-link">
                         {{ mijoz.title }}
+                    </a>
+                </td>
+                <td>
+                    <a href="#" class="name-link">
+                        {{ mijoz.phone }}
+                    </a>
+                </td>
+                <td>
+                    <a href="#" class="name-link">
+                        {{ mijoz.date }}
+                    </a>
+                </td>
+                <td>
+                    <a href="#" class="name-link">
+                        {{ mijoz.filial }}
                     </a>
                 </td>
                 <td>
